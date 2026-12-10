@@ -4,8 +4,8 @@ const path = require("path");
 const session = require('express-session');
 const flash = require('connect-flash');
 const exphbs = require('express-handlebars');
-const port = process.env.PORT || 3000;
 const hbs = require("hbs")
+const { port, sessionSecret } = require("./config");
 const collection = require("./db/conn");
 
 
@@ -22,7 +22,7 @@ app.use(express.urlencoded({ extended: false }))
 
 // ** Session Middleware Setup **
 app.use(session({
-    secret: 'X2$8jL^!4qZ3n@T7uB5#kV$w9rP&yM1J%',   // Replace with a strong secret
+    secret: sessionSecret,
     resave: false,
     saveUninitialized: true,
     cookie: { secure: false }  // Set 'secure: true' in production if using HTTPS
