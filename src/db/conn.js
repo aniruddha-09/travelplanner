@@ -1,10 +1,11 @@
+const { mongodbUri } = require("../config");
 const express = require("express");
 const mongoose = require("mongoose");
 const app = express();
 const port = process.env.PORT || 3000;
 
 
-mongoose.connect("mongodb+srv://Aniruddha:.g7gTR!nF4XF2aR@mini-project.c0ery.mongodb.net/?retryWrites=true&w=majority&appName=Mini-project")
+mongoose.connect(mongodbUri)
 .then(() => {
     console.log("Database connection successful");
 

@@ -4,6 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
     "dev": "nodemon src/app.js"
   },
   "keywords": [],
@@ -12,6 +13,7 @@
   "description": "",
   "dependencies": {
     "connect-flash": "^0.1.1",
+    "dotenv": "^18.0.10",
     "express": "^4.19.2",
     "express-handlebars": "^8.0.1",
     "express-middleware": "^3.4.2",
